@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.image.Image?>
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="view.ChangeAvatar"
+            prefHeight="400.0" prefWidth="600.0"
+            stylesheets="@../CSS/Style.css">
+    <center>
+        <VBox alignment="CENTER" spacing="20">
+            <Label alignment="CENTER" text="Choose your avatar from above or from file chooser" id="label" />
+        <HBox alignment="CENTER" spacing="20">
+            <ImageView fx:id="imageView1" fitHeight="100.0" fitWidth="100.0" layoutX="10.0"
+                            layoutY="10.0" pickOnBounds="true" preserveRatio="true" >
+                        <Image url="@../IMAGES/Man 01.jpg" backgroundLoading="true"/>
+            </ImageView>
+            <ImageView fx:id="imageView2" fitHeight="100.0" fitWidth="100.0" layoutX="110.0"
+                            layoutY="10.0" pickOnBounds="true" preserveRatio="true">
+                        <Image url="@../IMAGES/Man 02.jpg" backgroundLoading="true"/>
+            </ImageView>
+            <ImageView fx:id="imageView3" fitHeight="100.0" fitWidth="100.0" layoutX="210.0"
+                            layoutY="10.0" pickOnBounds="true" preserveRatio="true">
+                        <Image url="@../IMAGES/Man 03.jpg" backgroundLoading="true"/>
+            </ImageView>
+            <ImageView fx:id="imageView4" fitHeight="100.0" fitWidth="100.0" layoutX="310.0"
+                             layoutY="10.0" pickOnBounds="true" preserveRatio="true">
+                        <Image url="@../IMAGES/Man 04.jpg" backgroundLoading="true"/>
+            </ImageView>
+        </HBox>
+        <VBox alignment="CENTER" spacing="20">
+            <Button text="Avatar 1" onMouseClicked="#Avatar1"/>
+            <Button text="Avatar 2" onMouseClicked="#Avatar2"/>
+            <Button text="Avatar 3" onMouseClicked="#Avatar3"/>
+            <Button text="Avatar 4" onMouseClicked="#Avatar4"/>
+        </VBox>
+        </VBox>
+    </center>
+
+
+    <right>
+        <Button text="Back" onMouseClicked="#Back"/>
+    </right>
+
+</BorderPane>

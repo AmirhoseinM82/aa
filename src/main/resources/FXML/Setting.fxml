@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<?import javafx.scene.text.Font?>
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="view.Setting"
+            prefHeight="400.0" prefWidth="600.0"
+            stylesheets="@../CSS/Style.css">
+   <center>
+       <VBox spacing="20" alignment="CENTER">
+           <Label text="Hardness Rate" id="label">
+               <font>
+                   <Font name="System Bold" size="10.0" />
+               </font>
+           </Label>
+           <HBox spacing="10" alignment="CENTER">
+               <CheckBox text="Hardness rate 1"   onMouseClicked="#hardnessRate1"/>
+               <CheckBox text="Hardness rate 2"   onMouseClicked="#hardnessRate2"/>
+               <CheckBox text="Hardness rate 3"   onMouseClicked="#hardnessRate3"/>
+           </HBox>
+           <Label text="Number of balls" id="label">
+               <font>
+                   <Font name="System Bold" size="10.0" />
+               </font>
+           </Label>
+           <HBox spacing="10" alignment="CENTER">
+               <CheckBox text="8"   onMouseClicked="#numberOfBalls1"/>
+               <CheckBox text="12"  onMouseClicked="#numberOfBalls2"/>
+               <CheckBox text="16"  onMouseClicked="#numberOfBalls3"/>
+           </HBox>
+           <Label text="Game Map" id="label">
+               <font>
+                   <Font name="System Bold" size="10.0" />
+               </font>
+           </Label>
+           <HBox spacing="10" alignment="CENTER">
+               <CheckBox text="Map 1"   onMouseClicked="#map1"/>
+               <CheckBox text="Map 2"   onMouseClicked="#map2"/>
+               <CheckBox text="Map 3"   onMouseClicked="#map3"/>
+           </HBox>
+           <HBox spacing="10" alignment="CENTER">
+               <CheckBox text="Sound 1"   onMouseClicked="#sound1"/>
+               <CheckBox text="Sound 2"   onMouseClicked="#sound2"/>
+               <CheckBox text="Sound 3"   onMouseClicked="#sound3"/>
+           </HBox>
+           <VBox spacing="5" alignment="CENTER">
+               <Button text="Mute" onMouseClicked="#mute"/>
+               <Button text="Dark/Light" onMouseClicked="#darkMode"/>
+               <Button text="English/فارسی" onMouseClicked="#languageChange"/>
+               <Button text="ButtonChange" onMouseClicked="#buttonChange"/>
+               <Button text="Back" onMouseClicked="#back"/>
+           </VBox>
+
+       </VBox>
+   </center>
+
+</BorderPane>
